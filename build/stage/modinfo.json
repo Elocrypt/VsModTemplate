@@ -1,0 +1,15 @@
+{
+  "type": "code",
+  "modid": "elotemplate",
+  "name": "Template",
+  "authors": [ "Elocrypt" ],
+  "description": "Vintage Story Development Template",
+  "version": "1.0.0",
+  "side": "Universal",
+  "requiredOnClient": true,
+  "requiredOnServer": true,
+  "dependencies": {
+    "game": "1.22.0"
+  },
+  "website": "https://github.com/Elocrypt/Template"
+}
