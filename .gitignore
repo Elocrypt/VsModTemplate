@@ -10,7 +10,7 @@
 *.userosscache
 *.sln.docstates
 *.sln
-*.csproj
+/.continue/
 
 # User-specific files (MonoDevelop/Xamarin Studio)
 *.userprefs
